@@ -1,0 +1,130 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #2f3e46;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navegación */
+nav {
+    background-color: #354f52;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Secciones */
+section {
+    padding: 20px;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #52796f;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+/* Hover en filas */
+tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* Imagenes */
+.img-pequeña {
+    display: block;
+    margin: 20px 0; /* Centra la imagen */
+    width: 5%;        /* Tamaños */
+    max-width: 500px;  /* No se hace gigante */
+    height: auto;      /* Mantiene proporción */
+}
+.img-html {
+    display: block;
+    margin: 20px 0; /* Centra la imagen */
+    width: 10%;        /* Tamaños */
+    max-width: 500px;  /* No se hace gigante */
+    height: auto;      /* Mantiene proporción */
+}
+.img-css {
+    display: block;
+    margin: 20px 0; /* Centra la imagen */
+    width: 5%;        /* Tamaños */
+    max-width: 500px;  /* No se hace gigante */
+    height: auto;      /* Mantiene proporción */
+}
+.img-css2 {
+    display: block;
+    margin: 20px 0; /* Centra la imagen */
+    width: 20%;        /* Tamaños */
+    max-width: 500px;  /* No se hace gigante */
+    height: auto;      /* Mantiene proporción */
+}
+.img-mediana {
+    display: block;
+    margin: 20px 0; /* Centra la imagen */
+    width: 90%;        /* Tamaños */
+    max-width: 700px;  /* No se hace gigante */
+    height: auto;      /* Mantiene proporción */
+}
+/* Video embebido */
+.video-container {
+    text-align: center; /* Centra el video */
+    margin: 20px 0;
+}
+
+.video-container iframe {
+    width: 70%;       /* Tamaño intermedio */
+    height: 400px;
+    max-width: 800px; /* No crezca demasiado */
+    border: none;
+}
+
+/* Footer */
+footer {
+    background-color: #2f3e46;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.titulo-html {
+    display: flex;        /* Coloca en línea */
+    align-items: center;  /* Alinea verticalmente */
+    gap: 10px;            /* Espacio entre imagen y texto */
+}
+
+.titulo-html img {
+    width: 40px;          /* Tamaño del icono */
+    height: auto;
+    margin: 0;            /* Quita márgenes */
+}

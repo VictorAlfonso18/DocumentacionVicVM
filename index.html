@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación de HTML y CSS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!--
+        - Se incluye la hoja de estilos externa "styles.css".
+        - Viewport para diseño responsivo.
+        - Charset UTF-8 para soportar caracteres especiales.
+    -->
+</head>
+<body>
+
+<!-- Menú de navegación principal -->
+<nav>
+    <ul>
+        <li><a href="#html-section">Sección de HTML</a></li>
+        <li><a href="#css-section">Sección de CSS</a></li>
+        <li><a href="#css-selectors">Selectores</a></li>
+        <li><a href="#extra-info">Extras</a></li>
+    </ul>
+</nav>
+
+<!-- Encabezado principal de la página -->
+<header>
+    <h1>
+        Documentación de HTML y CSS
+    </h1>
+    <p>Programacion Web</p>
+    <!-- Comentario: título principal y subtítulo de la documentación -->
+</header>
+
+<main>
+
+<!-- Sección 1: Fundamentos de HTML -->
+<section id="html-section">
+   <div class="titulo-html">
+    <img src="img/unnamed.png" alt="Icono HTML Sección" class="img-pequeña">
+    <h2>1. Fundamentos de HTML ¿Qué es?</h2>
+</div>
+    <p><strong>HTML </strong>(HyperText Markup Language o Lenguaje de Marcado de Hipertexto) es el código estándar que se utiliza para estructurar y organizar el contenido de una página web.
+    </p>
+    <p> No es un lenguaje de programación, ya que no ejecuta lógica, sino un lenguaje de marcado que indica al navegador qué elementos componen un sitio (títulos, párrafos, imágenes, enlaces) y cómo deben mostrarse.
+    </p>
+    <img src="img/HTML5_logo_and_wordmark.svg.png" alt="Icono HTML Sección" class="img-html">
+     <p> A continuacion una tabla sobre las etiquetas mas importantes en html.
+    </p>
+    <!-- Tabla de etiquetas HTML -->
+     <h3>Tabla de Etiquetas HTML (30 Documentadas)</h3>
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Etiqueta (Tag)</th>
+            <th>Descripción Funcional</th>
+            <th>Ejemplo de Código</th>
+            <th>Video Tutorial</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>&lt;html&gt;</td><td>Contenedor raíz del documento.</td><td><code>&lt;html lang="es"&gt;...&lt;/html&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>2</td><td>&lt;head&gt;</td><td>Metadatos del documento.</td><td><code>&lt;head&gt;&lt;title&gt;Mi Web&lt;/title&gt;&lt;/head&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>3</td><td>&lt;body&gt;</td><td>Contenido principal de la página.</td><td><code>&lt;body&gt;&lt;p&gt;Hola&lt;/p&gt;&lt;/body&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>4</td><td>&lt;title&gt;</td><td>Título que aparece en la pestaña.</td><td><code>&lt;title&gt;Mi Página&lt;/title&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>5</td><td>&lt;meta&gt;</td><td>Metadatos como charset o viewport.</td><td><code>&lt;meta charset="UTF-8"&gt;</code></td><td>No disponible</td></tr>
+        <tr><td>6</td><td>&lt;link&gt;</td><td>Enlaza CSS externo.</td><td><code>&lt;link rel="stylesheet" href="styles.css"&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>7</td><td>&lt;header&gt;</td><td>Cabecera de la página o sección.</td><td><code>&lt;header&gt;&lt;h1&gt;Bienvenidos&lt;/h1&gt;&lt;/header&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>8</td><td>&lt;nav&gt;</td><td>Menú de navegación.</td><td><code>&lt;nav&gt;&lt;ul&gt;&lt;li&gt;Inicio&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>9</td><td>&lt;main&gt;</td><td>Contenido principal.</td><td><code>&lt;main&gt;&lt;article&gt;Texto aquí&lt;/article&gt;&lt;/main&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>10</td><td>&lt;section&gt;</td><td>Sección temática.</td><td><code>&lt;section&gt;&lt;h2&gt;Sección&lt;/h2&gt;&lt;/section&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>11</td><td>&lt;article&gt;</td><td>Contenido independiente.</td><td><code>&lt;article&gt;&lt;p&gt;Noticia&lt;/p&gt;&lt;/article&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>12</td><td>&lt;aside&gt;</td><td>Contenido relacionado, lateral.</td><td><code>&lt;aside&gt;&lt;p&gt;Publicidad&lt;/p&gt;&lt;/aside&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>13</td><td>&lt;footer&gt;</td><td>Pie de página.</td><td><code>&lt;footer&gt;&lt;p&gt;Derechos reservados&lt;/p&gt;&lt;/footer&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>14</td><td>&lt;h1&gt;</td><td>Título principal.</td><td><code>&lt;h1&gt;Bienvenido&lt;/h1&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>15</td><td>&lt;h2&gt;</td><td>Subtítulo.</td><td><code>&lt;h2&gt;Sección 1&lt;/h2&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>16</td><td>&lt;h3&gt;</td><td>Sub-subtítulo.</td><td><code>&lt;h3&gt;Tema&lt;/h3&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>17</td><td>&lt;p&gt;</td><td>Párrafo de texto.</td><td><code>&lt;p&gt;Este es un párrafo.&lt;/p&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>18</td><td>&lt;span&gt;</td><td>Contenedor en línea.</td><td><code>&lt;span style="color:red"&gt;Texto rojo&lt;/span&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>19</td><td>&lt;div&gt;</td><td>Contenedor de bloque.</td><td><code>&lt;div class="caja"&gt;Contenido&lt;/div&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>20</td><td>&lt;strong&gt;</td><td>Texto importante.</td><td><code>&lt;strong&gt;Importante&lt;/strong&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>21</td><td>&lt;em&gt;</td><td>Texto enfatizado (cursiva).</td><td><code>&lt;em&gt;Énfasis&lt;/em&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>22</td><td>&lt;br&gt;</td><td>Salto de línea.</td><td><code>Línea 1&lt;br&gt;Línea 2</code></td><td>No disponible</td></tr>
+        <tr><td>23</td><td>&lt;hr&gt;</td><td>Línea horizontal.</td><td><code>&lt;hr&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>24</td><td>&lt;ul&gt;</td><td>Lista sin orden.</td><td><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>25</td><td>&lt;ol&gt;</td><td>Lista ordenada.</td><td><code>&lt;ol&gt;&lt;li&gt;Primer elemento&lt;/li&gt;&lt;/ol&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>26</td><td>&lt;li&gt;</td><td>Elemento de lista.</td><td><code>&lt;li&gt;Elemento&lt;/li&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>27</td><td>&lt;img&gt;</td><td>Imagen en la página.</td><td><code>&lt;img src="foto.jpg" alt="Foto"&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>28</td><td>&lt;a&gt;</td><td>Enlace a otra página.</td><td><code>&lt;a href="https://google.com"&gt;Google&lt;/a&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>29</td><td>&lt;form&gt;</td><td>Formulario para entrada de datos.</td><td><code>&lt;form action="#" method="post"&gt;&lt;/form&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>30</td><td>&lt;input&gt;</td><td>Campo de entrada de datos.</td><td><code>&lt;input type="text" name="nombre"&gt;</code></td><td><a href="#">Ver video</a></td></tr>
+    </tbody>
+</table>
+    <p class="pie-seccion">Fin de la sección de Fundamentos de HTML</p>
+</section>
+
+<!-- Sección 2: Estilos CSS -->
+<section id="css-section">
+  <div class="titulo-html">
+        <img src="img/Css_logo.png" alt="Icono HTML Sección" class="img-css">
+        <h2>1. Fundamentos de CSS</h2>
+    </div>
+
+    <article>
+        <p><strong>CSS</strong> (siglas en inglés de Cascading Style Sheets), o Hojas de Estilo en Cascada, es el lenguaje que se utiliza para definir la apariencia y el diseño de los documentos escritos en HTML.</p>
+        <p>Si el HTML es el esqueleto de una página web, el CSS es la capa de pintura, la ropa y el estilo. Su función principal es separar el contenido (texto y estructura) de su presentación visual.</p>
+    </article>
+
+    <article>
+        <h3>2. Sintaxis y estructura de una regla CSS</h3>
+        <p>Una regla CSS se compone de un <strong>selector</strong>, un <strong>bloque de declaración</strong> (entre llaves), <strong>propiedades</strong> y <strong>valores</strong>.</p>
+        
+        
+        
+        <pre><code>
+/* Ejemplo de Regla CSS */
+selector {
+    propiedad: valor;
+}
+
+h1 {
+    color: #3498db;
+    font-size: 24px;
+}
+        </code></pre>
+    </article>
+
+    <h3 id="css-selectors">
+        <img src="img/CSS-Logo-2011.png" alt="Icono Selectores" class="img-css2">
+        3. Tipos de Selectores
+    </h3>
+
+    <div class="sub-seccion">
+        <h4>A. Selectores Simples</h4>
+        <p>Seleccionan elementos directamente por su nombre, clase, ID o de forma global.</p>
+        <ul>
+            <li><code>* { }</code> - <strong>Universal:</strong> Aplica a todos los elementos.</li>
+            <li><code>p { }</code> - <strong>Elemento:</strong> Selecciona todas las etiquetas &lt;p&gt;.</li>
+            <li><code>.clase { }</code> - <strong>Clase:</strong> Selecciona elementos con ese atributo class.</li>
+            <li><code>#id { }</code> - <strong>ID:</strong> Selecciona un único elemento con ese ID.</li>
+        </ul>
+    </div>
+
+    <div class="sub-seccion">
+        <h4>B. Selectores Combinadores</h4>
+        <p>Explican la relación jerárquica entre los elementos del HTML.</p>
+        <ul>
+            <li><code>div p { }</code> - <strong>Descendiente:</strong> Párrafos dentro de un div.</li>
+            <li><code>ul > li { }</code> - <strong>Hijo directo:</strong> LIs que son hijos inmediatos de un UL.</li>
+            <li><code>h1 + p { }</code> - <strong>Hermano adyacente:</strong> El primer párrafo después de un H1.</li>
+            <li><code>h2 ~ p { }</code> - <strong>Hermano general:</strong> Todos los párrafos que siguen a un H2.</li>
+        </ul>
+    </div>
+
+    <div class="sub-seccion">
+        <h4>C. Selectores de Pseudo-clase</h4>
+        <p>Se utilizan para definir el estilo de un elemento según su estado o posición.</p>
+        <pre><code>
+button:hover { background: blue; }    /* Al pasar el mouse */
+li:nth-child(2) { color: red; }      /* El segundo elemento de la lista */
+input:focus { border: 2px solid; }   /* Cuando el input está activo */
+        </code></pre>
+    </div>
+
+    <div class="sub-seccion">
+        <h4>D. Selectores de Pseudo-elementos</h4>
+        <p>Permiten diseñar partes específicas y detalladas de un elemento.</p>
+        <pre><code>
+p::first-line { font-weight: bold; } /* Estiliza la primera línea */
+.caja::before { content: "Nota: "; } /* Inserta contenido antes */
+.caja::after { content: " icon"; }   /* Inserta contenido después */
+        </code></pre>
+    </div>
+
+    <div class="sub-seccion">
+        <h4>E. Selectores de Atributos</h4>
+        <p>Seleccionan elementos basándose en la presencia o valor de sus atributos HTML.</p>
+        <pre><code>
+[title] { cursor: help; }              /* Elementos con atributo title */
+input[type="email"] { color: green; }  /* Valor exacto del atributo */
+a[href^="https"] { font-weight: 800; } /* El valor comienza con https */
+        </code></pre>
+    </div>
+
+    <p class="pie-seccion">Fin de la sub-sección de Selectores CSS</p>
+
+    <!-- Tabla de propiedades CSS -->
+    <h3>Tabla de Propiedades CSS (30 Documentadas)</h3>
+<table>
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Propiedad</th>
+            <th>Descripción</th>
+            <th>Ejemplo</th>
+            <th>Video Tutorial</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>color</td><td>Color del texto</td><td><code>color: red;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>2</td><td>font-size</td><td>Tamaño de la fuente</td><td><code>font-size: 18px;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>3</td><td>font-family</td><td>Tipo de letra</td><td><code>font-family: Arial, sans-serif;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>4</td><td>text-align</td><td>Alineación del texto</td><td><code>text-align: center;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>5</td><td>font-weight</td><td>Grosor del texto</td><td><code>font-weight: bold;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>6</td><td>line-height</td><td>Altura de la línea</td><td><code>line-height: 1.6;</code></td><td>No disponible</td></tr>
+        <tr><td>7</td><td>text-decoration</td><td>Decoración del texto</td><td><code>text-decoration: underline;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>8</td><td>letter-spacing</td><td>Espacio entre letras</td><td><code>letter-spacing: 2px;</code></td><td>No disponible</td></tr>
+        <tr><td>9</td><td>background-color</td><td>Color de fondo</td><td><code>background-color: #f0f0f0;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>10</td><td>background-image</td><td>Imagen de fondo</td><td><code>background-image: url('fondo.jpg');</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>11</td><td>opacity</td><td>Transparencia</td><td><code>opacity: 0.7;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>12</td><td>width</td><td>Ancho del elemento</td><td><code>width: 300px;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>13</td><td>height</td><td>Alto del elemento</td><td><code>height: 150px;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>14</td><td>margin</td><td>Espacio exterior</td><td><code>margin: 20px;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>15</td><td>padding</td><td>Espacio interior</td><td><code>padding: 15px;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>16</td><td>border</td><td>Borde del elemento</td><td><code>border: 2px solid black;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>17</td><td>border-radius</td><td>Esquinas redondeadas</td><td><code>border-radius: 10px;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>18</td><td>box-shadow</td><td>Sombra de la caja</td><td><code>box-shadow: 2px 2px 5px gray;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>19</td><td>display</td><td>Modo de visualización</td><td><code>display: flex;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>20</td><td>position</td><td>Tipo de posición</td><td><code>position: relative;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>21</td><td>top</td><td>Distancia superior</td><td><code>top: 10px;</code></td><td>No disponible</td></tr>
+        <tr><td>22</td><td>left</td><td>Distancia izquierda</td><td><code>left: 20px;</code></td><td>No disponible</td></tr>
+        <tr><td>23</td><td>z-index</td><td>Orden de apilamiento</td><td><code>z-index: 100;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>24</td><td>overflow</td><td>Manejo de contenido extra</td><td><code>overflow: auto;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>25</td><td>flex-direction</td><td>Dirección flexbox</td><td><code>flex-direction: column;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>26</td><td>justify-content</td><td>Alineación eje X</td><td><code>justify-content: space-between;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>27</td><td>align-items</td><td>Alineación eje Y</td><td><code>align-items: center;</code></td><td><a href="#">Ver video</a></td></tr>
+        <tr><td>28</td><td>cursor</td><td>Estilo del puntero</td><td><code>cursor: pointer;</code></td><td>No disponible</td></tr>
+        <tr><td>29</td><td>visibility</td><td>Ocultar elemento</td><td><code>visibility: hidden;</code></td><td>No disponible</td></tr>
+        <tr><td>30</td><td>transition</td><td>Animación de cambio</td><td><code>transition: all 0.3s ease;</code></td><td><a href="#">Ver video</a></td></tr>
+    </tbody>
+</table>
+    <p class="pie-seccion">Fin de la sección de Propiedades CSS</p>
+</section>
+
+<section id="video-section">
+    <h2>Aprende a implementar HTML y CSS paso a paso en este video del canal deivchoi:</h2>
+    <div class="video-container">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Y-OhzQpsRwI?si=q5PW6ztwn0UkUbLO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- Sección 3: Conceptos Avanzados -->
+<section id="extra-info">
+    <h2>
+        3. Conceptos Avanzados
+    </h2>
+
+    <!-- Artículo 1: Unidades de medida -->
+    <article>
+        <h3>
+            Unidades de Medida
+        </h3>
+        <p>Es importante diferenciar entre unidades fijas y relativas para un diseño responsivo eficaz:</p>
+        <ul>
+            <li><strong>px:</strong> Valor fijo en píxeles. Ej: <code>font-size: 16px;</code></li>
+            <li><strong>em:</strong> Relativo al tamaño de fuente del elemento padre. Ej: <code>font-size: 1.2em;</code></li>
+            <li><strong>rem:</strong> Relativo al tamaño de fuente del <code>html</code>. Ej: <code>font-size: 1.5rem;</code></li>
+            <li><strong>%:</strong> Relativo al contenedor. Ej: <code>width: 50%;</code></li>
+            <li><strong>vw / vh:</strong> Porcentaje del viewport (ventana del navegador). Ej: <code>width: 80vw;</code></li>
+        </ul>
+        <p>Estas unidades permiten un diseño más flexible y adaptativo para distintos dispositivos.</p>
+        <p class="pie-seccion">Fin del artículo de Unidades de Medida</p>
+    </article>
+
+    <!-- Artículo 2: Modelo de caja -->
+    <article>
+        <h3>
+            Modelo de Caja (Box Model)
+        </h3>
+        <p>Todo elemento HTML se representa como una caja rectangular compuesta por:</p>
+        <ul>
+            <li><strong>Content:</strong> Contenido del elemento.</li>
+            <li><strong>Padding:</strong> Espacio interno entre contenido y borde.</li>
+            <li><strong>Border:</strong> Borde del elemento.</li>
+            <li><strong>Margin:</strong> Espacio exterior, separa de otros elementos.</li>
+        </ul>
+        <p>Comprender el box model es esencial para manejar tamaños, alineación y espacios correctamente.</p>
+        <img src="img/images2.png" alt="Icono Caja" class="titulo-icono">
+        <p class="pie-seccion">Fin del artículo del Modelo de Caja</p>
+    </article>
+
+    <!-- Artículo 3: Flexbox -->
+    <article>
+        <h3>
+            Flexbox (Diseño flexible)
+        </h3>
+        <p>Flexbox facilita la distribución de elementos en filas o columnas con alineación automática.</p>
+        <ul>
+            <li><strong>display: flex;</strong> activa el modo flex en un contenedor.</li>
+            <li><strong>flex-direction:</strong> dirección de los elementos (row, column).</li>
+            <li><strong>justify-content:</strong> alineación horizontal (start, center, space-between).</li>
+            <li><strong>align-items:</strong> alineación vertical (flex-start, center, stretch).</li>
+        </ul>
+        <p>Flexbox es clave para layouts modernos, responsivos y centrado de contenido.</p>
+        <img src="img/Gemini_Generated_Image_ws43kkws43kkws43.png" alt="Icono Flexbox" class="img-mediana">
+        <p class="pie-seccion">Fin del artículo de Flexbox</p>
+    </article>
+
+    <!-- Artículo 4: Pseudo-clases y Pseudo-elementos -->
+    <article>
+        <h3>
+            Pseudo-clases y Pseudo-elementos
+        </h3>
+        <p>Permiten estilos dinámicos sin añadir clases adicionales:</p>
+        <ul>
+            <li><strong>Pseudo-clases:</strong> estados del elemento, ej. <code>:hover</code>, <code>:focus</code>, <code>:nth-child(2)</code></li>
+            <li><strong>Pseudo-elementos:</strong> partes específicas del elemento, ej. <code>::before</code>, <code>::after</code></li>
+        </ul>
+        <p>Útiles para animaciones, decoraciones y efectos visuales sin modificar el HTML.</p>
+        <p class="pie-seccion">Fin del artículo de Pseudo-clases y Pseudo-elementos</p>
+    </article>
+</section>
+<!-- Sección Buenas Prácticas -->
+<section id="consejos">
+    <h2>Buenas Prácticas</h2>
+    <ul>
+        <li>Usar nombres de clases y IDs descriptivos.</li>
+        <li>Mantener CSS separado en un archivo externo.</li>
+        <li>Evitar inline styles siempre que sea posible.</li>
+        <li>Comentar el código HTML y CSS para claridad.</li>
+        <li>Optimizar imágenes y videos para web.</li>
+        <li>Probar la compatibilidad en varios navegadores.</li>
+        <li>Seguir la semántica de HTML para accesibilidad.</li>
+    </ul>
+</section>
+
+<!-- Pie de página de toda la documentación -->
+<footer>
+    <p>Documentación realizada por Víctor Alfonso V.M. 2026</p>
+</footer>
+
+</main>
+
+</body>
+</html>
